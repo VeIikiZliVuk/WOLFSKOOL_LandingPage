@@ -1,0 +1,39 @@
+
+How to Implement:
+    Locate Your Stylesheet:
+        Open the CSS file linked to the "Naša Banka" webpage (e.g., styles.css).
+    Add the CSS Code:
+        Copy and paste the provided CSS snippet into your stylesheet.
+    Adjust Selectors:
+        Replace .nav-button, .menu-button, and .e-bank-button with the actual class names used for your buttons. For example:
+            If the navigation buttons have a class like .nav-item, use that instead of .nav-button.
+            If the menu buttons share a class like .menu-item, use that instead of .menu-button.
+    Test the Changes:
+        Save the stylesheet and refresh the webpage. Check that all buttons (navigation, menu, and "E-BANK") now have slightly rounded corners and a dark grey outline. Adjust the selectors if some buttons are unaffected.
+
+Customization Options:
+    Rounding: If 5px feels too rounded or not rounded enough, try 3px for a subtler effect or 8px for more noticeable rounding.
+    Outline Color: The #333 color is a dark grey. For an even darker shade, use #222. For a slightly lighter grey, try #555.
+    Outline Thickness: If the 1px border feels too thin, increase it to 2px for a bolder outline.
+
+This solution will transform your square buttons into slightly rounded ones with a dark grey outline, improving their visual appeal and making them pop against the page’s vibrant design. Let me know if you need help finding the correct class names or further tweaks!
+....
+<link rel="stylesheet" href="styles.css"> 
+povezuje styles.css sa HTMLom, kopirati tamo pri vhu posle fonta.
+mozda posle promijeniti class na button, tj. dodati class na button (class = .navi ili tako nesto)
+....
+
+button:hover {
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+}
+
+Ovo mi je ChatGPT ponudio kao bonus, hover buttons.
+
+
+...
+
+FONTOVI:
+Comfortaa font sa GOOGLE FONTS:         "https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap"
+Roboto font sa GOOGLE FONTS:          "https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"

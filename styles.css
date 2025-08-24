@@ -1,0 +1,16 @@
+/* Apply rounding and dark grey outline to all relevant buttons */
+/*.nav-button, .menu-button{
+  border-radius: 5px; (Slightly rounded corners )
+  border: 1px solid #333;  (dark grey outline )
+}*/
+
+button{
+border-radius: 8px;
+border: 3px solid #333;
+}
+
+button:hover {
+  background-color: #222;
+  color: white;
+  cursor: pointer;
+}

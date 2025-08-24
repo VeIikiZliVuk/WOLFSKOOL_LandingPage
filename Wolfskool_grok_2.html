@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WOLFSKOOL - Online ESL School</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"> 
+  <style>
+    /* Global Styles */
+    body {
+      font-family: 'Comfortaa', sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333333;
+    }
+
+    /* Header */
+    header {
+      background-color: #D35400;
+      color: white;
+      padding: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: #D35400;
+      color: white;
+      text-align: center;
+      padding: 4rem 1rem;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero button {
+      background-color: #333333;
+      color: white;
+      padding: 1rem 2rem;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    /* Features Section */
+    .features {
+      background-color: #333333;
+      color: white;
+      padding: 4rem 1rem;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .feature {
+      text-align: center;
+      margin: 1rem;
+      max-width: 300px;
+    }
+
+    .feature img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 1rem;
+    }
+
+    .feature h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .feature p {
+      font-size: 1rem;
+    }
+
+    /* CTA Section */
+    .cta {
+      background-color: #D35400;
+      color: white;
+      text-align: center;
+      padding: 4rem 1rem;
+    }
+
+    .cta h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .contact-options a {
+      background-color: #333333;
+      color: white;
+      padding: 1rem 2rem;
+      margin: 0.5rem;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .donate {
+      background-color: #333333;
+      color: white;
+      padding: 0.5rem 1rem;
+      margin-top: 1rem;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+
+    /* Chatbot */
+    .chatbot {
+      position: fixed;
+      bottom: 1rem;
+      right: 1rem;
+    }
+
+    .chatbot button {
+      background-color: #D35400;
+      color: white;
+      padding: 1rem;
+      border: none;
+      cursor: pointer;
+    }
+
+    .chat-window {
+      display: none;
+      background-color: white;
+      border: 1px solid #333333;
+      padding: 1rem;
+      width: 300px;
+      height: 400px;
+      position: absolute;
+      bottom: 4rem;
+      right: 0;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .chat-window .avatar {
+      width: 50px;
+      height: 50px;
+      background-color: #D35400;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+
+    .chat-window .messages {
+      height: 300px;
+      overflow-y: scroll;
+      margin-bottom: 1rem;
+    }
+
+    .chat-window input {
+      width: 100%;
+      padding: 0.5rem;
+      border: 1px solid #333333;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .feature {
+        max-width: 100%;
+      }
+
+      .contact-options a {
+        display: block;
+        margin: 0.5rem 0;
+      }
+    }
+    button:hover {
+  background-color: #222;
+  color: white;
+  cursor: pointer;
+}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">🐺 WOLFSKOOL</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Courses</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Master English Conversations with WOLFSKOOL</h1>
+    <p>Boost your career and confidence with online ESL lessons</p>
+    <button onclick="location.href='#cta'">Get in Touch</button>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="feature">
+      <img src="icon1.png" alt="Personalized Lessons">
+      <h2>Tailored to Your Needs</h2>
+      <p>Customized lessons to improve your conversational English for work and life</p>
+    </div>
+    <div class="feature">
+      <img src="icon2.png" alt="Flexible Scheduling">
+      <h2>Learn Anytime, Anywhere</h2>
+      <p>Convenient online classes that fit your busy schedule</p>
+    </div>
+    <div class="feature">
+      <img src="icon3.png" alt="Expert Instructors">
+      <h2>Learn from the Best</h2>
+      <p>Professors with years of experience in teaching English</p>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta" id="cta">
+    <h2>Ready to Improve Your English? Contact Us Today!</h2>
+    <div class="contact-options">
+      <a href="mailto: wolfskool@gmail.com">Email Us</a>
+      <a href="tel: +387 65 965 877">Call Now</a>
+      <a href="#">Follow Us</a>
+    </div>
+    <a href="https://www.paypal.com/donate?hosted_button_id=YOUR_BUTTON_ID" class="donate">Donate</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 WOLFSKOOL & Grok</p>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms of Use</a>
+    <a href="#">Contact Us</a>
+  </footer>
+
+  <!-- Chatbot -->
+  <div class="chatbot">
+    <button onclick="toggleChat()">Chat with Wolfie</button>
+    <div class="chat-window" id="chatWindow">
+      <div class="avatar"></div>
+      <div class="messages" id="messages"></div>
+      <input type="text" id="chatInput" placeholder="Type a message...">
+    </div>
+  </div>
+
+  <script>
+    // Chatbot Functionality
+    const chatWindow = document.getElementById('chatWindow');
+    const messages = document.getElementById('messages');
+    const input = document.getElementById('chatInput');
+
+    function toggleChat() {
+      chatWindow.style.display = chatWindow.style.display === 'block' ? 'none' : 'block';
+    }
+
+    input.addEventListener('keypress', (e) => {
+      if (e.key === 'Enter') {
+        const message = input.value;
+        messages.innerHTML += `<p><strong>You:</strong> ${message}</p>`;
+        input.value = '';
+
+        // Simple responses
+        if (message.toLowerCase().includes('courses')) {
+          messages.innerHTML += `<p><strong>Wolfie:</strong> We offer English conversation and standard courses for all ages.</p>`;
+        } else if (message.toLowerCase().includes('sign up')) {
+          messages.innerHTML += `<p><strong>Wolfie:</strong> You can sign up by contacting us via email or phone.</p>`;
+          } else if (message.toLowerCase().includes('hello') || message.toLowerCase().includes('zdravo')) {
+          messages.innerHTML += `<p><strong>Wolfie:</strong> Well, Hello to you too on this beautiful day 😉.</p>`;
+        } else {
+          messages.innerHTML += `<p><strong>Wolfie:</strong> I'm not sure how to respond to that. Please contact us for more information.</p>`;
+        }
+        messages.scrollTop = messages.scrollHeight;
+      }
+    });
+  </script>
+</body>
+</html>
